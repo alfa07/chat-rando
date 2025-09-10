@@ -133,7 +133,7 @@ export default function Chat() {
             <MessageCircle className="text-primary-foreground" size={16} />
           </div>
           <div>
-            <h1 className="text-lg font-semibold text-foreground" data-testid="app-title">ChatFlow</h1>
+            <h1 className="text-lg font-semibold text-foreground" data-testid="app-title">Chat Rando</h1>
             <p className="text-xs text-muted-foreground" data-testid="connection-status">
               {isConnected ? (
                 <>
@@ -169,7 +169,7 @@ export default function Chat() {
         <div className="p-4 bg-muted/50 border-b border-border" data-testid="welcome-message">
           <p className="text-center text-sm text-muted-foreground">
             <AlertCircle className="inline w-4 h-4 mr-1" />
-            Welcome to ChatFlow! You are now connected as{' '}
+            Welcome to Chat Rando! You are now connected as{' '}
             <span className="font-medium text-foreground" data-testid="current-username">
               {currentUser.username}
             </span>
